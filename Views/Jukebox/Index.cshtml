@@ -1,0 +1,9 @@
+@model List<MvcMovie.Models.Collection>
+
+<h2>Genres</h2>
+<ul>
+@foreach (Collection collection in Model)
+{
+    <li>@collection.Name</li>
+}
+</ul>

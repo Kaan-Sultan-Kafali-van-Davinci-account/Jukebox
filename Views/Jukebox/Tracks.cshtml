@@ -1,0 +1,10 @@
+@model List<MvcMovie.Models.Track>
+
+<h2>@ViewData["GenreName"] songs</h2>
+<ul>
+@foreach (Track track in Model)
+{
+    <li>@track.Title (@track.BPM BPM)</li>
+}
+</ul>
+<a asp-action="Index">[Back to collections]</a>
